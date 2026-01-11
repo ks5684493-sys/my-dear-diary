@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Dear Diary</title>
+
+<!-- App Theme -->
+<meta name="theme-color" content="#020617">
+
+<style>
+/* ===== CSS ===== */
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#020617;
+  color:#e5e7eb;
+}
+
+header{
+  text-align:center;
+  padding:16px;
+  font-size:22px;
+}
+
+.card{
+  margin:16px;
+  padding:16px;
+  border-radius:16px;
+  background:#0f172a;
+}
+
+button{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background:#7dd3fc;
+  color:#020617;
+  font-size:16px;
+}
+
+.hidden{
+  display:none;
+}
+.small{
+  font-size:13px;
+  color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Fake Screen (Privacy) -->
+<div id="fakeScreen" class="card">
+  <h2>Notes</h2>
+  <p class="small">Study • Tasks • Ideas</p>
+  <button onclick="unlock()">Continue</button>
+</div>
+
+<!-- Real App -->
+<div id="realApp" class="hidden">
+  <header>🌸 My Dear Diary</header>
+
+  <div class="card">
+    🌍 <b>Emotional World</b><br>
+    <span class="small">Explore moods as a world</span>
+  </div>
+
+  <div class="card">
+    👤 <b>Characters</b><br>
+    <span class="small">Family • Friends • Society • Future You</span>
+  </div>
+
+  <div class="card">
+    📔 <b>Diary Layers</b><br>
+    <span class="small">Thought • Emotion • Reflection</span>
+  </div>
+</div>
+
+<script>
+/* ===== JavaScript ===== */
+function unlock(){
+  document.getElementById("fakeScreen").classList.add("hidden");
+  document.getElementById("realApp").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
+
+
